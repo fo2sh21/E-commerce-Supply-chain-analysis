@@ -45,7 +45,7 @@ The analysis broke into five phases:
 ## Files in This Repo
 
 - `Supply_Chain_Optimization.ipynb` — The full analysis notebook with code, visualizations, and commentary
-- `data/` — The OLIST datasets (orders, order_items, payments, reviews, products, sellers, customers, geolocation)
+- `data/` — The OLIST dataset (grab it from Kaggle https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 ## Technologies Used
 
