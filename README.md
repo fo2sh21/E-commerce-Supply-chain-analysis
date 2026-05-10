@@ -2,6 +2,8 @@
 
 This project digs into the OLIST Brazilian e-commerce dataset (~112k orders) to figure out what's causing late deliveries and how to redesign the logistics network. The analysis moves from diagnosis to prediction to prescription, ending with concrete recommendations for a Hub & Spoke model with Micro-Fulfillment Centers.
 
+### checkout the [dashboard](https://fadywagdy.is-a.dev/e-commerce_supply_chain_optimization)
+
 ## The Problem
 
 OLIST was hemorrhaging customer trust through late deliveries. Orders were arriving after the promised date, customers were leaving bad reviews, and the business had no way to flag at-risk orders at checkout. On top of that, the entire fulfillment network was basically São Paulo and nothing else—a single hub handling nearly everything while demand spread across 27 states.
@@ -45,7 +47,7 @@ The analysis broke into five phases:
 ## Files in This Repo
 
 - `Supply_Chain_Optimization.ipynb` — The full analysis notebook with code, visualizations, and commentary
-- `data/` — The OLIST dataset (grab it from Kaggle https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- `data/` — The OLIST dataset (grab it from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce))
 
 ## Technologies Used
 
